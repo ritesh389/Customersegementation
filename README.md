@@ -1,2 +1,2 @@
-# Customersegementation
-Customersegementation &amp; analytics
+# Customersegmentation
+Customersegmentation &amp; analytics
